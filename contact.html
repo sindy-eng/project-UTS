@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Iron House GYM</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo header.png" alt="Iron House GYM Logo" />
+      <h1>Iron House GYM</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero contact-hero">
+    <div class="hero-content">
+      <h1>Hubungi Kami</h1>
+      <p>Punya pertanyaan seputar gym? Silakan kirim pesan, kami akan segera merespons.</p>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact-content">
+    <div class="contact-card">
+      <h2>Form Kontak</h2>
+
+      <form class="contact-form" novalidate>
+        <label for="name">Nama Lengkap</label>
+        <input type="text" id="name" name="name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+        
+        <label for="subject">Subjek</label>
+        <input type="text" id="subject" name="subject">
+        
+        <label for="message">Pesan</label>
+        <textarea id="message" name="message"></textarea>
+        
+        <button type="submit" class="btn-primary">Kirim Pesan</button>
+      </form>
+
+      <!-- Notifikasi ditempatkan di bawah form -->
+      <div id="form-notification"></div>
+
+      <div class="contact-info">
+        <h3>Informasi Lainnya</h3>
+        <p>📍 Alamat: Jl. Ketintang No.1, Kota Surabaya</p>
+        <p>📞 Telepon: +62 812 3456 7890</p>
+        <p>✉️ Email: info@ironhousegym.com</p>
+      </div>
+
+      <div class="back-home">
+        <a href="index.html" class="btn-secondary">Kembali ke Home</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-bottom">© <span id="year"></span> Iron House GYM. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Link JS -->
+  <script src="script contact.js"></script>
+</body>
+</html>
